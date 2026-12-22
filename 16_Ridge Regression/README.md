@@ -53,3 +53,13 @@ Organized logically from regularization intuition to custom mathematical impleme
 ├── ridge-regression-gradient-descent.ipynb
 └── ridge-regression-key-understandings.ipynb
 ```
+
+---
+
+## 📚 Official Documentation & References
+
+- [Scikit-learn – Linear Models (Ridge Regression)](https://scikit-learn.org/stable/modules/linear_model.html)
+- [Scikit-learn – Ridge API](https://scikit-learn.org/stable/modules/generated/sklearn.linear_model.Ridge.html)
+- [Scikit-learn – RidgeCV API](https://scikit-learn.org/stable/modules/generated/sklearn.linear_model.RidgeCV.html)
+- [NumPy – Linear Algebra (numpy.linalg)](https://numpy.org/doc/stable/reference/routines.linalg.html)
+- [NumPy – User Guide](https://numpy.org/doc/stable/user/index.html)

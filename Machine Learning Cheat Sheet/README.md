@@ -77,3 +77,21 @@ Machine Learning Cheat Sheet/
 ├── Support Vector Machines Cheat Sheet.png
 └── Voting Ensemble Cheat Sheet.png
 ```
+
+---
+
+## 📚 Official Documentation & References
+
+- [Scikit-learn – User Guide](https://scikit-learn.org/stable/user_guide.html)
+- [Scikit-learn – Linear Models](https://scikit-learn.org/stable/modules/linear_model.html)
+- [Scikit-learn – Stochastic Gradient Descent](https://scikit-learn.org/stable/modules/sgd.html)
+- [Scikit-learn – Naive Bayes](https://scikit-learn.org/stable/modules/naive_bayes.html)
+- [Scikit-learn – Nearest Neighbors](https://scikit-learn.org/stable/modules/neighbors.html)
+- [Scikit-learn – Support Vector Machines](https://scikit-learn.org/stable/modules/svm.html)
+- [Scikit-learn – Decision Trees](https://scikit-learn.org/stable/modules/tree.html)
+- [Scikit-learn – Ensemble Methods](https://scikit-learn.org/stable/modules/ensemble.html)
+- [Scikit-learn – Metrics and Scoring](https://scikit-learn.org/stable/modules/model_evaluation.html)
+- [Scikit-learn – Underfitting vs. Overfitting Example](https://scikit-learn.org/stable/auto_examples/model_selection/plot_underfitting_overfitting.html)
+- [NumPy – User Guide](https://numpy.org/doc/stable/user/index.html)
+- [Pandas – User Guide](https://pandas.pydata.org/docs/user_guide/index.html)
+- [Matplotlib – Pyplot Tutorial](https://matplotlib.org/stable/tutorials/pyplot.html)

@@ -2822,3 +2822,23 @@ flowchart TD
 10. **Monitor feature distributions after deployment.**
 
 > 🚀 **Feature engineering is not simply converting data into numbers. It is the process of converting raw information into representations that help a machine learning model understand the problem.**
+
+---
+
+## 📚 Official Documentation & References
+
+- [Scikit-learn – Preprocessing Data](https://scikit-learn.org/stable/modules/preprocessing.html)
+- [Scikit-learn – ColumnTransformer API](https://scikit-learn.org/stable/modules/generated/sklearn.compose.ColumnTransformer.html)
+- [Scikit-learn – Pipeline API](https://scikit-learn.org/stable/modules/generated/sklearn.pipeline.Pipeline.html)
+- [Scikit-learn – SimpleImputer API](https://scikit-learn.org/stable/modules/generated/sklearn.impute.SimpleImputer.html)
+- [Scikit-learn – OneHotEncoder API](https://scikit-learn.org/stable/modules/generated/sklearn.preprocessing.OneHotEncoder.html)
+- [Scikit-learn – LabelEncoder API](https://scikit-learn.org/stable/modules/generated/sklearn.preprocessing.LabelEncoder.html)
+- [Scikit-learn – StandardScaler API](https://scikit-learn.org/stable/modules/generated/sklearn.preprocessing.StandardScaler.html)
+- [Scikit-learn – MinMaxScaler API](https://scikit-learn.org/stable/modules/generated/sklearn.preprocessing.MinMaxScaler.html)
+- [Scikit-learn – PolynomialFeatures API](https://scikit-learn.org/stable/modules/generated/sklearn.preprocessing.PolynomialFeatures.html)
+- [Scikit-learn – Feature Selection](https://scikit-learn.org/stable/modules/feature_selection.html)
+- [Scikit-learn – Feature Extraction](https://scikit-learn.org/stable/modules/feature_extraction.html)
+- [Scikit-learn – TfidfVectorizer API](https://scikit-learn.org/stable/modules/generated/sklearn.feature_extraction.text.TfidfVectorizer.html)
+- [Scikit-learn – Common Pitfalls (Data Leakage)](https://scikit-learn.org/stable/common_pitfalls.html)
+- [NumPy – User Guide](https://numpy.org/doc/stable/user/index.html)
+- [Pandas – User Guide](https://pandas.pydata.org/docs/user_guide/index.html)

@@ -1396,3 +1396,20 @@ flowchart LR
 **K-Means = Choose K → Initialize → Assign → Update → Repeat → Evaluate.**
 
 Remember: **scaling + sensible K + good initialization + domain validation** are the foundation of a useful K-Means solution.
+
+---
+
+## 📚 Official Documentation & References
+
+- [Scikit-learn – Clustering User Guide](https://scikit-learn.org/stable/modules/clustering.html)
+- [Scikit-learn – KMeans API](https://scikit-learn.org/stable/modules/generated/sklearn.cluster.KMeans.html)
+- [Scikit-learn – MiniBatchKMeans API](https://scikit-learn.org/stable/modules/generated/sklearn.cluster.MiniBatchKMeans.html)
+- [Scikit-learn – silhouette_score API](https://scikit-learn.org/stable/modules/generated/sklearn.metrics.silhouette_score.html)
+- [Scikit-learn – PCA API](https://scikit-learn.org/stable/modules/generated/sklearn.decomposition.PCA.html)
+- [Scikit-learn – StandardScaler API](https://scikit-learn.org/stable/modules/generated/sklearn.preprocessing.StandardScaler.html)
+- [Scikit-learn – SimpleImputer API](https://scikit-learn.org/stable/modules/generated/sklearn.impute.SimpleImputer.html)
+- [Scikit-learn – Pipeline API](https://scikit-learn.org/stable/modules/generated/sklearn.pipeline.Pipeline.html)
+- [Python – pathlib Module](https://docs.python.org/3/library/pathlib.html)
+- [NumPy – User Guide](https://numpy.org/doc/stable/user/index.html)
+- [Pandas – User Guide](https://pandas.pydata.org/docs/user_guide/index.html)
+- [Matplotlib – Pyplot Tutorial](https://matplotlib.org/stable/tutorials/pyplot.html)

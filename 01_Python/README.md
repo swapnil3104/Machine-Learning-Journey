@@ -58,3 +58,12 @@ Organized logically from fundamental concepts to core data structures:
 ├── 0_helloword.py
 └── README.md
 ```
+
+---
+
+## 📚 Official Documentation & References
+
+- [Python – Official Tutorial](https://docs.python.org/3/tutorial/index.html)
+- [Python – Built-in Types (int, float, str, bool, list, tuple)](https://docs.python.org/3/library/stdtypes.html)
+- [Python – Built-in Functions](https://docs.python.org/3/library/functions.html)
+- [Jupyter – Documentation](https://docs.jupyter.org/en/latest/)

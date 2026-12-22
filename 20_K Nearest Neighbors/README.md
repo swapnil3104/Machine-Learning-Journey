@@ -2885,3 +2885,19 @@ flowchart TD
 10. **The most useful question to ask from a decision-region plot is:**
 
 > **"What class would this model predict at different locations in feature space?"**
+
+---
+
+## 📚 Official Documentation & References
+
+- [Scikit-learn – Nearest Neighbors User Guide](https://scikit-learn.org/stable/modules/neighbors.html)
+- [Scikit-learn – KNeighborsClassifier API](https://scikit-learn.org/stable/modules/generated/sklearn.neighbors.KNeighborsClassifier.html)
+- [Scikit-learn – KNeighborsRegressor API](https://scikit-learn.org/stable/modules/generated/sklearn.neighbors.KNeighborsRegressor.html)
+- [Scikit-learn – StandardScaler API](https://scikit-learn.org/stable/modules/generated/sklearn.preprocessing.StandardScaler.html)
+- [Scikit-learn – MinMaxScaler API](https://scikit-learn.org/stable/modules/generated/sklearn.preprocessing.MinMaxScaler.html)
+- [Scikit-learn – Hyperparameter Search (GridSearchCV)](https://scikit-learn.org/stable/modules/grid_search.html)
+- [Scikit-learn – Pipeline API](https://scikit-learn.org/stable/modules/generated/sklearn.pipeline.Pipeline.html)
+- [mlxtend – plot_decision_regions](https://rasbt.github.io/mlxtend/user_guide/plotting/plot_decision_regions/)
+- [NumPy – User Guide](https://numpy.org/doc/stable/user/index.html)
+- [Pandas – User Guide](https://pandas.pydata.org/docs/user_guide/index.html)
+- [Matplotlib – Pyplot Tutorial](https://matplotlib.org/stable/tutorials/pyplot.html)

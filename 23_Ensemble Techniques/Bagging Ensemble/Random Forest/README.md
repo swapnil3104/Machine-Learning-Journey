@@ -1112,3 +1112,19 @@ flowchart TD
 10. Practice explaining trade-offs and failure modes in interviews.
 
 **One-line memory aid:** Random Forest = many diverse decision trees + aggregated predictions = often more stable generalization than a single tree.
+
+---
+
+## 📚 Official Documentation & References
+
+- [Scikit-learn – Ensemble Methods](https://scikit-learn.org/stable/modules/ensemble.html)
+- [Scikit-learn – RandomForestClassifier API](https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.RandomForestClassifier.html)
+- [Scikit-learn – RandomForestRegressor API](https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.RandomForestRegressor.html)
+- [Scikit-learn – Permutation Feature Importance](https://scikit-learn.org/stable/modules/permutation_importance.html)
+- [Scikit-learn – classification_report API](https://scikit-learn.org/stable/modules/generated/sklearn.metrics.classification_report.html)
+- [Scikit-learn – roc_auc_score API](https://scikit-learn.org/stable/modules/generated/sklearn.metrics.roc_auc_score.html)
+- [Scikit-learn – r2_score API](https://scikit-learn.org/stable/modules/generated/sklearn.metrics.r2_score.html)
+- [Scikit-learn – Cross-Validation](https://scikit-learn.org/stable/modules/cross_validation.html)
+- [NumPy – User Guide](https://numpy.org/doc/stable/user/index.html)
+- [Pandas – User Guide](https://pandas.pydata.org/docs/user_guide/index.html)
+- [Matplotlib – Pyplot Tutorial](https://matplotlib.org/stable/tutorials/pyplot.html)

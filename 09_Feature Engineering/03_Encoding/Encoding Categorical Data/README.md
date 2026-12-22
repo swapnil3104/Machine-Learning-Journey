@@ -492,3 +492,13 @@ Encoded Number
 - **Ordinal Encoding** is appropriate only when categories have a natural order.
 - **Target Encoding** is powerful for datasets with many unique categories but must be applied carefully to avoid data leakage.
 ```
+
+---
+
+## 📚 Official Documentation & References
+
+- [Scikit-learn – Preprocessing Data](https://scikit-learn.org/stable/modules/preprocessing.html)
+- [Scikit-learn – OneHotEncoder API](https://scikit-learn.org/stable/modules/generated/sklearn.preprocessing.OneHotEncoder.html)
+- [Scikit-learn – OrdinalEncoder API](https://scikit-learn.org/stable/modules/generated/sklearn.preprocessing.OrdinalEncoder.html)
+- [Scikit-learn – LabelEncoder API](https://scikit-learn.org/stable/modules/generated/sklearn.preprocessing.LabelEncoder.html)
+- [Scikit-learn – TargetEncoder API](https://scikit-learn.org/stable/modules/generated/sklearn.preprocessing.TargetEncoder.html)

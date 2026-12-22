@@ -1907,3 +1907,17 @@ Advanced Tree-Based ML
 > together create a powerful predictive model. The key to a good tree is
 > not making it as deep as possible---it is finding the right balance
 > between **fit and generalization**.
+
+---
+
+## 📚 Official Documentation & References
+
+- [Scikit-learn – Decision Trees User Guide](https://scikit-learn.org/stable/modules/tree.html)
+- [Scikit-learn – DecisionTreeClassifier API](https://scikit-learn.org/stable/modules/generated/sklearn.tree.DecisionTreeClassifier.html)
+- [Scikit-learn – DecisionTreeRegressor API](https://scikit-learn.org/stable/modules/generated/sklearn.tree.DecisionTreeRegressor.html)
+- [Scikit-learn – plot_tree API](https://scikit-learn.org/stable/modules/generated/sklearn.tree.plot_tree.html)
+- [Scikit-learn – Cost-Complexity Pruning Example](https://scikit-learn.org/stable/auto_examples/tree/plot_cost_complexity_pruning.html)
+- [dtreeviz – Official Repository & Guide](https://github.com/parrt/dtreeviz)
+- [Scikit-learn – Cross-Validation](https://scikit-learn.org/stable/modules/cross_validation.html)
+- [Pandas – User Guide](https://pandas.pydata.org/docs/user_guide/index.html)
+- [Matplotlib – Pyplot Tutorial](https://matplotlib.org/stable/tutorials/pyplot.html)

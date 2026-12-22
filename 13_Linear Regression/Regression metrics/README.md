@@ -1950,3 +1950,18 @@ Choose Based on Business Requirements
 > **Residual analysis tells you what your metrics may be hiding.**
 
 > **The best metric is the one aligned with the real-world cost of prediction errors.**
+
+---
+
+## 📚 Official Documentation & References
+
+- [Scikit-learn – Metrics and Scoring (Regression Metrics)](https://scikit-learn.org/stable/modules/model_evaluation.html)
+- [Scikit-learn – mean_absolute_error API](https://scikit-learn.org/stable/modules/generated/sklearn.metrics.mean_absolute_error.html)
+- [Scikit-learn – mean_squared_error API](https://scikit-learn.org/stable/modules/generated/sklearn.metrics.mean_squared_error.html)
+- [Scikit-learn – root_mean_squared_error API](https://scikit-learn.org/stable/modules/generated/sklearn.metrics.root_mean_squared_error.html)
+- [Scikit-learn – r2_score API](https://scikit-learn.org/stable/modules/generated/sklearn.metrics.r2_score.html)
+- [Scikit-learn – Cross-Validation](https://scikit-learn.org/stable/modules/cross_validation.html)
+- [Scikit-learn – train_test_split API](https://scikit-learn.org/stable/modules/generated/sklearn.model_selection.train_test_split.html)
+- [NumPy – User Guide](https://numpy.org/doc/stable/user/index.html)
+- [Pandas – User Guide](https://pandas.pydata.org/docs/user_guide/index.html)
+- [Matplotlib – Pyplot Tutorial](https://matplotlib.org/stable/tutorials/pyplot.html)

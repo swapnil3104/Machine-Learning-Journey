@@ -1001,3 +1001,20 @@ flowchart TD
 - [ ] Record the random seed, scoring metric, split strategy, and library versions.
 
 **One-line summary:** K-Fold Cross-Validation evaluates a model over multiple train-validation partitions to provide a more robust view of generalization and to support model selection, while careful splitting and leakage prevention remain essential.
+
+---
+
+## 📚 Official Documentation & References
+
+- [Scikit-learn – Cross-Validation](https://scikit-learn.org/stable/modules/cross_validation.html)
+- [Scikit-learn – KFold API](https://scikit-learn.org/stable/modules/generated/sklearn.model_selection.KFold.html)
+- [Scikit-learn – StratifiedKFold API](https://scikit-learn.org/stable/modules/generated/sklearn.model_selection.StratifiedKFold.html)
+- [Scikit-learn – RepeatedKFold API](https://scikit-learn.org/stable/modules/generated/sklearn.model_selection.RepeatedKFold.html)
+- [Scikit-learn – GroupKFold API](https://scikit-learn.org/stable/modules/generated/sklearn.model_selection.GroupKFold.html)
+- [Scikit-learn – LeaveOneOut API](https://scikit-learn.org/stable/modules/generated/sklearn.model_selection.LeaveOneOut.html)
+- [Scikit-learn – TimeSeriesSplit API](https://scikit-learn.org/stable/modules/generated/sklearn.model_selection.TimeSeriesSplit.html)
+- [Scikit-learn – Hyperparameter Search (GridSearchCV)](https://scikit-learn.org/stable/modules/grid_search.html)
+- [Scikit-learn – Pipeline API](https://scikit-learn.org/stable/modules/generated/sklearn.pipeline.Pipeline.html)
+- [Scikit-learn – Common Pitfalls (Data Leakage)](https://scikit-learn.org/stable/common_pitfalls.html)
+- [NumPy – User Guide](https://numpy.org/doc/stable/user/index.html)
+- [Pandas – User Guide](https://pandas.pydata.org/docs/user_guide/index.html)

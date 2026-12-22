@@ -1143,3 +1143,14 @@ Repeat
 Softmax Regression extends Logistic Regression to multiclass classification. The model first computes a linear score for every class, converts those scores into normalized probabilities using Softmax, and learns its parameters by minimizing multiclass cross-entropy loss.
 
 It is a useful **interpretable baseline for multiclass classification**, especially when the relationship between features and classes can be represented reasonably well with linear decision boundaries.
+
+---
+
+## 📚 Official Documentation & References
+
+- [Scikit-learn – Linear Models (Multinomial Logistic Regression)](https://scikit-learn.org/stable/modules/linear_model.html)
+- [Scikit-learn – LogisticRegression API](https://scikit-learn.org/stable/modules/generated/sklearn.linear_model.LogisticRegression.html)
+- [Scikit-learn – StandardScaler API](https://scikit-learn.org/stable/modules/generated/sklearn.preprocessing.StandardScaler.html)
+- [Scikit-learn – train_test_split API](https://scikit-learn.org/stable/modules/generated/sklearn.model_selection.train_test_split.html)
+- [Scikit-learn – Metrics and Scoring](https://scikit-learn.org/stable/modules/model_evaluation.html)
+- [NumPy – User Guide](https://numpy.org/doc/stable/user/index.html)

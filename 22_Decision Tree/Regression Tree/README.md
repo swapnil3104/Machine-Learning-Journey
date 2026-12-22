@@ -1546,3 +1546,16 @@ Advanced Tree-Based Regression
 ```
 
 > 🌳 **Remember:** A Regression Tree does not learn one global equation. It divides the feature space into regions and assigns a numerical prediction to each region. The key practical skill is controlling tree complexity so that the model learns useful patterns instead of memorizing noise.
+
+---
+
+## 📚 Official Documentation & References
+
+- [Scikit-learn – Decision Trees User Guide](https://scikit-learn.org/stable/modules/tree.html)
+- [Scikit-learn – DecisionTreeRegressor API](https://scikit-learn.org/stable/modules/generated/sklearn.tree.DecisionTreeRegressor.html)
+- [Scikit-learn – plot_tree API](https://scikit-learn.org/stable/modules/generated/sklearn.tree.plot_tree.html)
+- [Scikit-learn – Cost-Complexity Pruning Example](https://scikit-learn.org/stable/auto_examples/tree/plot_cost_complexity_pruning.html)
+- [Scikit-learn – mean_squared_error API](https://scikit-learn.org/stable/modules/generated/sklearn.metrics.mean_squared_error.html)
+- [Scikit-learn – Cross-Validation](https://scikit-learn.org/stable/modules/cross_validation.html)
+- [Pandas – User Guide](https://pandas.pydata.org/docs/user_guide/index.html)
+- [Matplotlib – Pyplot Tutorial](https://matplotlib.org/stable/tutorials/pyplot.html)

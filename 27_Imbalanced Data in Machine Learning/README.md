@@ -1312,3 +1312,21 @@ flowchart TD
 - **Compare** a baseline with class weighting and suitable resampling.
 - **Tune** the threshold on validation data.
 - **Validate** the selected model on untouched test data.
+
+---
+
+## 📚 Official Documentation & References
+
+- [imbalanced-learn – Documentation](https://imbalanced-learn.org/stable/)
+- [imbalanced-learn – Over-sampling (SMOTE, ADASYN)](https://imbalanced-learn.org/stable/over_sampling.html)
+- [imbalanced-learn – Under-sampling](https://imbalanced-learn.org/stable/under_sampling.html)
+- [imbalanced-learn – Pipeline API](https://imbalanced-learn.org/stable/references/generated/imblearn.pipeline.Pipeline.html)
+- [Scikit-learn – precision_recall_curve API](https://scikit-learn.org/stable/modules/generated/sklearn.metrics.precision_recall_curve.html)
+- [Scikit-learn – average_precision_score API](https://scikit-learn.org/stable/modules/generated/sklearn.metrics.average_precision_score.html)
+- [Scikit-learn – roc_auc_score API](https://scikit-learn.org/stable/modules/generated/sklearn.metrics.roc_auc_score.html)
+- [Scikit-learn – StratifiedKFold API](https://scikit-learn.org/stable/modules/generated/sklearn.model_selection.StratifiedKFold.html)
+- [Scikit-learn – LogisticRegression API](https://scikit-learn.org/stable/modules/generated/sklearn.linear_model.LogisticRegression.html)
+- [NumPy – User Guide](https://numpy.org/doc/stable/user/index.html)
+- [Pandas – User Guide](https://pandas.pydata.org/docs/user_guide/index.html)
+- [Matplotlib – Pyplot Tutorial](https://matplotlib.org/stable/tutorials/pyplot.html)
+- [Seaborn – User Guide & Tutorial](https://seaborn.pydata.org/tutorial.html)

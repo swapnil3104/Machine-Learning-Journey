@@ -3292,3 +3292,23 @@ For multiclass classification, Precision, Recall and F1 can be calculated indepe
 * Scikit-learn — `precision_recall_fscore_support`: definitions, formulas, averaging strategies, and support.
 * Scikit-learn — Multiclass and multilabel model evaluation.
 * Microsoft Azure — Multiclass metrics and confusion matrix interpretation.
+
+---
+
+## 📚 Official Documentation & References
+
+- [Scikit-learn – Metrics and Scoring](https://scikit-learn.org/stable/modules/model_evaluation.html)
+- [Scikit-learn – precision_recall_fscore_support API](https://scikit-learn.org/stable/modules/generated/sklearn.metrics.precision_recall_fscore_support.html)
+- [Scikit-learn – confusion_matrix API](https://scikit-learn.org/stable/modules/generated/sklearn.metrics.confusion_matrix.html)
+- [Scikit-learn – classification_report API](https://scikit-learn.org/stable/modules/generated/sklearn.metrics.classification_report.html)
+- [Scikit-learn – roc_auc_score API](https://scikit-learn.org/stable/modules/generated/sklearn.metrics.roc_auc_score.html)
+- [Scikit-learn – average_precision_score API](https://scikit-learn.org/stable/modules/generated/sklearn.metrics.average_precision_score.html)
+- [Scikit-learn – mean_absolute_error API](https://scikit-learn.org/stable/modules/generated/sklearn.metrics.mean_absolute_error.html)
+- [Scikit-learn – mean_squared_error API](https://scikit-learn.org/stable/modules/generated/sklearn.metrics.mean_squared_error.html)
+- [Scikit-learn – r2_score API](https://scikit-learn.org/stable/modules/generated/sklearn.metrics.r2_score.html)
+- [Scikit-learn – Multiclass and Multioutput Algorithms](https://scikit-learn.org/stable/modules/multiclass.html)
+- [Scikit-learn – Cross-Validation](https://scikit-learn.org/stable/modules/cross_validation.html)
+- [Scikit-learn – StratifiedKFold API](https://scikit-learn.org/stable/modules/generated/sklearn.model_selection.StratifiedKFold.html)
+- [Scikit-learn – train_test_split API](https://scikit-learn.org/stable/modules/generated/sklearn.model_selection.train_test_split.html)
+- [NumPy – User Guide](https://numpy.org/doc/stable/user/index.html)
+- [Pandas – User Guide](https://pandas.pydata.org/docs/user_guide/index.html)

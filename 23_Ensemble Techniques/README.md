@@ -2659,3 +2659,21 @@ Production-Ready Ensemble
 **Core principle:**
 
 > **Don't simply add more models. Build a diverse, well-validated collection of models whose combined errors are smaller than the errors of the individual models.**
+
+---
+
+## 📚 Official Documentation & References
+
+- [Scikit-learn – Ensemble Methods](https://scikit-learn.org/stable/modules/ensemble.html)
+- [Scikit-learn – RandomForestClassifier API](https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.RandomForestClassifier.html)
+- [Scikit-learn – ExtraTreesClassifier API](https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.ExtraTreesClassifier.html)
+- [Scikit-learn – AdaBoostClassifier API](https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.AdaBoostClassifier.html)
+- [Scikit-learn – GradientBoostingClassifier API](https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.GradientBoostingClassifier.html)
+- [Scikit-learn – VotingClassifier API](https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.VotingClassifier.html)
+- [Scikit-learn – StackingClassifier API](https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.StackingClassifier.html)
+- [Scikit-learn – Probability Calibration](https://scikit-learn.org/stable/modules/calibration.html)
+- [XGBoost – Documentation](https://xgboost.readthedocs.io/en/stable/)
+- [LightGBM – Documentation](https://lightgbm.readthedocs.io/en/stable/)
+- [CatBoost – Documentation](https://catboost.ai/en/docs/)
+- [NumPy – User Guide](https://numpy.org/doc/stable/user/index.html)
+- [Pandas – User Guide](https://pandas.pydata.org/docs/user_guide/index.html)

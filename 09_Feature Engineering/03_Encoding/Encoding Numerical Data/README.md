@@ -2126,3 +2126,22 @@ Scaling Usually Not Required
 ```
 
 > **Golden Rule:** Always understand the distribution, scale, outliers, algorithm, and train-test separation before choosing a numerical preprocessing technique.
+
+---
+
+## 📚 Official Documentation & References
+
+- [Scikit-learn – Preprocessing Data](https://scikit-learn.org/stable/modules/preprocessing.html)
+- [Scikit-learn – StandardScaler API](https://scikit-learn.org/stable/modules/generated/sklearn.preprocessing.StandardScaler.html)
+- [Scikit-learn – MinMaxScaler API](https://scikit-learn.org/stable/modules/generated/sklearn.preprocessing.MinMaxScaler.html)
+- [Scikit-learn – RobustScaler API](https://scikit-learn.org/stable/modules/generated/sklearn.preprocessing.RobustScaler.html)
+- [Scikit-learn – MaxAbsScaler API](https://scikit-learn.org/stable/modules/generated/sklearn.preprocessing.MaxAbsScaler.html)
+- [Scikit-learn – Normalizer API](https://scikit-learn.org/stable/modules/generated/sklearn.preprocessing.Normalizer.html)
+- [Scikit-learn – KBinsDiscretizer API](https://scikit-learn.org/stable/modules/generated/sklearn.preprocessing.KBinsDiscretizer.html)
+- [Scikit-learn – PowerTransformer API](https://scikit-learn.org/stable/modules/generated/sklearn.preprocessing.PowerTransformer.html)
+- [Scikit-learn – QuantileTransformer API](https://scikit-learn.org/stable/modules/generated/sklearn.preprocessing.QuantileTransformer.html)
+- [Scikit-learn – Pipeline API](https://scikit-learn.org/stable/modules/generated/sklearn.pipeline.Pipeline.html)
+- [NumPy – User Guide](https://numpy.org/doc/stable/user/index.html)
+- [Pandas – User Guide](https://pandas.pydata.org/docs/user_guide/index.html)
+- [Matplotlib – Pyplot Tutorial](https://matplotlib.org/stable/tutorials/pyplot.html)
+- [Joblib – joblib.dump API](https://joblib.readthedocs.io/en/stable/generated/joblib.dump.html)

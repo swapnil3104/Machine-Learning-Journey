@@ -57,3 +57,11 @@ Organized logically from basic chart creation to multi-dataset analysis:
 ├── sharma-kohli.csv
 └── vk.csv
 ```
+
+---
+
+## 📚 Official Documentation & References
+
+- [Matplotlib – Pyplot Tutorial](https://matplotlib.org/stable/tutorials/pyplot.html)
+- [Matplotlib – Plot Types Gallery](https://matplotlib.org/stable/plot_types/index.html)
+- [Matplotlib – Pyplot API Summary](https://matplotlib.org/stable/api/pyplot_summary.html)

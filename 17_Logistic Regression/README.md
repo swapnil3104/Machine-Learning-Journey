@@ -2061,3 +2061,21 @@ z=\beta_0+\beta^TX
 
 > **One-line memory trick:**  
 > **Logistic Regression = Linear Score → Sigmoid → Probability → Threshold → Class**
+
+---
+
+## 📚 Official Documentation & References
+
+- [Scikit-learn – Linear Models (Logistic Regression)](https://scikit-learn.org/stable/modules/linear_model.html)
+- [Scikit-learn – LogisticRegression API](https://scikit-learn.org/stable/modules/generated/sklearn.linear_model.LogisticRegression.html)
+- [Scikit-learn – StandardScaler API](https://scikit-learn.org/stable/modules/generated/sklearn.preprocessing.StandardScaler.html)
+- [Scikit-learn – OneHotEncoder API](https://scikit-learn.org/stable/modules/generated/sklearn.preprocessing.OneHotEncoder.html)
+- [Scikit-learn – ColumnTransformer API](https://scikit-learn.org/stable/modules/generated/sklearn.compose.ColumnTransformer.html)
+- [Scikit-learn – Pipeline API](https://scikit-learn.org/stable/modules/generated/sklearn.pipeline.Pipeline.html)
+- [Scikit-learn – Hyperparameter Search (GridSearchCV)](https://scikit-learn.org/stable/modules/grid_search.html)
+- [Scikit-learn – Metrics and Scoring](https://scikit-learn.org/stable/modules/model_evaluation.html)
+- [Scikit-learn – confusion_matrix API](https://scikit-learn.org/stable/modules/generated/sklearn.metrics.confusion_matrix.html)
+- [Scikit-learn – roc_auc_score API](https://scikit-learn.org/stable/modules/generated/sklearn.metrics.roc_auc_score.html)
+- [NumPy – User Guide](https://numpy.org/doc/stable/user/index.html)
+- [Pandas – User Guide](https://pandas.pydata.org/docs/user_guide/index.html)
+- [Matplotlib – Pyplot Tutorial](https://matplotlib.org/stable/tutorials/pyplot.html)

@@ -2848,3 +2848,20 @@ Reduce dimensions when complexity matters.
 Prevent leakage always.
 Validate every transformation.
 ```
+
+---
+
+## 📚 Official Documentation & References
+
+- [Scikit-learn – Preprocessing Data](https://scikit-learn.org/stable/modules/preprocessing.html)
+- [Scikit-learn – PowerTransformer API](https://scikit-learn.org/stable/modules/generated/sklearn.preprocessing.PowerTransformer.html)
+- [Scikit-learn – QuantileTransformer API](https://scikit-learn.org/stable/modules/generated/sklearn.preprocessing.QuantileTransformer.html)
+- [Scikit-learn – FunctionTransformer API](https://scikit-learn.org/stable/modules/generated/sklearn.preprocessing.FunctionTransformer.html)
+- [Scikit-learn – PolynomialFeatures API](https://scikit-learn.org/stable/modules/generated/sklearn.preprocessing.PolynomialFeatures.html)
+- [Scikit-learn – StandardScaler API](https://scikit-learn.org/stable/modules/generated/sklearn.preprocessing.StandardScaler.html)
+- [Scikit-learn – MinMaxScaler API](https://scikit-learn.org/stable/modules/generated/sklearn.preprocessing.MinMaxScaler.html)
+- [Scikit-learn – RobustScaler API](https://scikit-learn.org/stable/modules/generated/sklearn.preprocessing.RobustScaler.html)
+- [Scikit-learn – ColumnTransformer API](https://scikit-learn.org/stable/modules/generated/sklearn.compose.ColumnTransformer.html)
+- [NumPy – User Guide](https://numpy.org/doc/stable/user/index.html)
+- [Pandas – User Guide](https://pandas.pydata.org/docs/user_guide/index.html)
+- [Matplotlib – Pyplot Tutorial](https://matplotlib.org/stable/tutorials/pyplot.html)

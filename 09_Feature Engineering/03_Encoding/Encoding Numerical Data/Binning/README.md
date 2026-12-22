@@ -981,3 +981,12 @@ Select Best Representation
 ```
 
 > **Remember:** Binning is not simply about creating categories. The goal is to create **useful, meaningful, and validated intervals** while preserving enough information for the ML task.
+
+---
+
+## 📚 Official Documentation & References
+
+- [Scikit-learn – KBinsDiscretizer API](https://scikit-learn.org/stable/modules/generated/sklearn.preprocessing.KBinsDiscretizer.html)
+- [Scikit-learn – Preprocessing Data](https://scikit-learn.org/stable/modules/preprocessing.html)
+- [Pandas – cut API](https://pandas.pydata.org/docs/reference/api/pandas.cut.html)
+- [Pandas – qcut API](https://pandas.pydata.org/docs/reference/api/pandas.qcut.html)

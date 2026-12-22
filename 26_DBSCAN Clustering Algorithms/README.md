@@ -1187,3 +1187,16 @@ flowchart TD
 - Core points grow clusters.
 - Border points join clusters but do not expand them.
 - Noise points remain unassigned unless later reached by a cluster.
+
+---
+
+## 📚 Official Documentation & References
+
+- [Scikit-learn – Clustering User Guide](https://scikit-learn.org/stable/modules/clustering.html)
+- [Scikit-learn – DBSCAN API](https://scikit-learn.org/stable/modules/generated/sklearn.cluster.DBSCAN.html)
+- [Scikit-learn – OPTICS API](https://scikit-learn.org/stable/modules/generated/sklearn.cluster.OPTICS.html)
+- [Scikit-learn – NearestNeighbors API](https://scikit-learn.org/stable/modules/generated/sklearn.neighbors.NearestNeighbors.html)
+- [Scikit-learn – StandardScaler API](https://scikit-learn.org/stable/modules/generated/sklearn.preprocessing.StandardScaler.html)
+- [NumPy – User Guide](https://numpy.org/doc/stable/user/index.html)
+- [Pandas – User Guide](https://pandas.pydata.org/docs/user_guide/index.html)
+- [Matplotlib – Pyplot Tutorial](https://matplotlib.org/stable/tutorials/pyplot.html)

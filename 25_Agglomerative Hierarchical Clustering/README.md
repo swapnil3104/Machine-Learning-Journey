@@ -1321,3 +1321,20 @@ flowchart LR
 **Agglomerative = Start Small → Find Closest Clusters → Merge → Update Distances → Repeat → Cut the Dendrogram.**
 
 Remember: **distance + linkage + scaling + cut strategy + interpretation** determine whether hierarchical clustering produces useful groups.
+
+---
+
+## 📚 Official Documentation & References
+
+- [Scikit-learn – Clustering User Guide](https://scikit-learn.org/stable/modules/clustering.html)
+- [Scikit-learn – AgglomerativeClustering API](https://scikit-learn.org/stable/modules/generated/sklearn.cluster.AgglomerativeClustering.html)
+- [Scikit-learn – silhouette_score API](https://scikit-learn.org/stable/modules/generated/sklearn.metrics.silhouette_score.html)
+- [Scikit-learn – PCA API](https://scikit-learn.org/stable/modules/generated/sklearn.decomposition.PCA.html)
+- [Scikit-learn – StandardScaler API](https://scikit-learn.org/stable/modules/generated/sklearn.preprocessing.StandardScaler.html)
+- [Scikit-learn – SimpleImputer API](https://scikit-learn.org/stable/modules/generated/sklearn.impute.SimpleImputer.html)
+- [SciPy – Hierarchical Clustering (scipy.cluster.hierarchy)](https://docs.scipy.org/doc/scipy/reference/cluster.hierarchy.html)
+- [SciPy – linkage API](https://docs.scipy.org/doc/scipy/reference/generated/scipy.cluster.hierarchy.linkage.html)
+- [SciPy – dendrogram API](https://docs.scipy.org/doc/scipy/reference/generated/scipy.cluster.hierarchy.dendrogram.html)
+- [SciPy – pdist API](https://docs.scipy.org/doc/scipy/reference/generated/scipy.spatial.distance.pdist.html)
+- [Pandas – User Guide](https://pandas.pydata.org/docs/user_guide/index.html)
+- [Matplotlib – Pyplot Tutorial](https://matplotlib.org/stable/tutorials/pyplot.html)

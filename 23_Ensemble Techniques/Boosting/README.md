@@ -1455,3 +1455,20 @@ monitoring.
 ------------------------------------------------------------------------
 
 **End of Notes --- Boosting in Machine Learning**
+
+---
+
+## 📚 Official Documentation & References
+
+- [Scikit-learn – Ensemble Methods (Boosting)](https://scikit-learn.org/stable/modules/ensemble.html)
+- [Scikit-learn – AdaBoostClassifier API](https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.AdaBoostClassifier.html)
+- [Scikit-learn – GradientBoostingClassifier API](https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.GradientBoostingClassifier.html)
+- [Scikit-learn – GradientBoostingRegressor API](https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.GradientBoostingRegressor.html)
+- [Scikit-learn – StratifiedKFold API](https://scikit-learn.org/stable/modules/generated/sklearn.model_selection.StratifiedKFold.html)
+- [Scikit-learn – Hyperparameter Search](https://scikit-learn.org/stable/modules/grid_search.html)
+- [XGBoost – Documentation](https://xgboost.readthedocs.io/en/stable/)
+- [LightGBM – Documentation](https://lightgbm.readthedocs.io/en/stable/)
+- [CatBoost – Documentation](https://catboost.ai/en/docs/)
+- [NumPy – User Guide](https://numpy.org/doc/stable/user/index.html)
+- [Pandas – User Guide](https://pandas.pydata.org/docs/user_guide/index.html)
+- [Matplotlib – Pyplot Tutorial](https://matplotlib.org/stable/tutorials/pyplot.html)

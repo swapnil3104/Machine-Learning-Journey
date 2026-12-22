@@ -988,3 +988,18 @@ flowchart TD
 - [ ] Document model order, preprocessing, class mappings, and package versions.
 
 **One-line summary:** Stacking learns how to combine base-model predictions using out-of-fold training data, while blending learns the combination from a dedicated holdout set; both require leakage-safe validation and should be retained only when they outperform a strong baseline.
+
+---
+
+## 📚 Official Documentation & References
+
+- [Scikit-learn – Ensemble Methods (Stacking)](https://scikit-learn.org/stable/modules/ensemble.html)
+- [Scikit-learn – StackingClassifier API](https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.StackingClassifier.html)
+- [Scikit-learn – StackingRegressor API](https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.StackingRegressor.html)
+- [Scikit-learn – KFold API](https://scikit-learn.org/stable/modules/generated/sklearn.model_selection.KFold.html)
+- [Scikit-learn – StratifiedKFold API](https://scikit-learn.org/stable/modules/generated/sklearn.model_selection.StratifiedKFold.html)
+- [Scikit-learn – Hyperparameter Search (GridSearchCV)](https://scikit-learn.org/stable/modules/grid_search.html)
+- [Scikit-learn – Pipeline API](https://scikit-learn.org/stable/modules/generated/sklearn.pipeline.Pipeline.html)
+- [Scikit-learn – roc_auc_score API](https://scikit-learn.org/stable/modules/generated/sklearn.metrics.roc_auc_score.html)
+- [Scikit-learn – r2_score API](https://scikit-learn.org/stable/modules/generated/sklearn.metrics.r2_score.html)
+- [NumPy – User Guide](https://numpy.org/doc/stable/user/index.html)

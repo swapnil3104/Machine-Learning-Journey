@@ -1912,3 +1912,16 @@ Train / Visualize / Analyze
 ### ⭐ One-Line Interview Answer
 
 > **PCA is an unsupervised linear dimensionality reduction technique that transforms correlated features into orthogonal principal components ordered by the amount of variance they explain.**
+
+---
+
+## 📚 Official Documentation & References
+
+- [Scikit-learn – Decomposition (PCA)](https://scikit-learn.org/stable/modules/decomposition.html)
+- [Scikit-learn – PCA API](https://scikit-learn.org/stable/modules/generated/sklearn.decomposition.PCA.html)
+- [Scikit-learn – IncrementalPCA API](https://scikit-learn.org/stable/modules/generated/sklearn.decomposition.IncrementalPCA.html)
+- [Scikit-learn – KernelPCA API](https://scikit-learn.org/stable/modules/generated/sklearn.decomposition.KernelPCA.html)
+- [Scikit-learn – StandardScaler API](https://scikit-learn.org/stable/modules/generated/sklearn.preprocessing.StandardScaler.html)
+- [Scikit-learn – Pipeline API](https://scikit-learn.org/stable/modules/generated/sklearn.pipeline.Pipeline.html)
+- [NumPy – Linear Algebra (numpy.linalg)](https://numpy.org/doc/stable/reference/routines.linalg.html)
+- [Matplotlib – Pyplot Tutorial](https://matplotlib.org/stable/tutorials/pyplot.html)

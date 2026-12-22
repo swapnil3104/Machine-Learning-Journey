@@ -1472,3 +1472,16 @@ flowchart TD
 > 📊 **Validate correctly** → select models and weights using training/validation data, then evaluate once on the final test set.
 
 > 🚀 **Voting Ensemble = Multiple Models + Combination Rule + Final Decision**
+
+---
+
+## 📚 Official Documentation & References
+
+- [Scikit-learn – Ensemble Methods (Voting)](https://scikit-learn.org/stable/modules/ensemble.html)
+- [Scikit-learn – VotingClassifier API](https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.VotingClassifier.html)
+- [Scikit-learn – VotingRegressor API](https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.VotingRegressor.html)
+- [Scikit-learn – Probability Calibration](https://scikit-learn.org/stable/modules/calibration.html)
+- [Scikit-learn – Cross-Validation](https://scikit-learn.org/stable/modules/cross_validation.html)
+- [Scikit-learn – Hyperparameter Search (GridSearchCV)](https://scikit-learn.org/stable/modules/grid_search.html)
+- [Scikit-learn – Pipeline API](https://scikit-learn.org/stable/modules/generated/sklearn.pipeline.Pipeline.html)
+- [Pandas – User Guide](https://pandas.pydata.org/docs/user_guide/index.html)

@@ -2771,3 +2771,16 @@ Train ML Model
 ```
 
 > ⭐ **Remember:** Choose the imputation method based on the **data type, distribution, outliers, missing-data pattern, and relationship between features**.
+
+---
+
+## 📚 Official Documentation & References
+
+- [Scikit-learn – Imputation of Missing Values](https://scikit-learn.org/stable/modules/impute.html)
+- [Scikit-learn – SimpleImputer API](https://scikit-learn.org/stable/modules/generated/sklearn.impute.SimpleImputer.html)
+- [Scikit-learn – KNNImputer API](https://scikit-learn.org/stable/modules/generated/sklearn.impute.KNNImputer.html)
+- [Scikit-learn – IterativeImputer API](https://scikit-learn.org/stable/modules/generated/sklearn.impute.IterativeImputer.html)
+- [Scikit-learn – ColumnTransformer API](https://scikit-learn.org/stable/modules/generated/sklearn.compose.ColumnTransformer.html)
+- [Scikit-learn – Pipeline API](https://scikit-learn.org/stable/modules/generated/sklearn.pipeline.Pipeline.html)
+- [Pandas – Working with Missing Data](https://pandas.pydata.org/docs/user_guide/missing_data.html)
+- [Matplotlib – Pyplot Tutorial](https://matplotlib.org/stable/tutorials/pyplot.html)

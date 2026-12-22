@@ -601,6 +601,28 @@ This repository is **community-powered** and grows through continuous feedback a
 
 <br/>
 
+---
+
+## 📚 Official Documentation & References
+
+- [Python – Documentation](https://docs.python.org/3/)
+- [NumPy – User Guide](https://numpy.org/doc/stable/user/index.html)
+- [Pandas – User Guide](https://pandas.pydata.org/docs/user_guide/index.html)
+- [Matplotlib – Pyplot Tutorial](https://matplotlib.org/stable/tutorials/pyplot.html)
+- [Seaborn – User Guide & Tutorial](https://seaborn.pydata.org/tutorial.html)
+- [SciPy – Statistical Functions (scipy.stats)](https://docs.scipy.org/doc/scipy/reference/stats.html)
+- [Scikit-learn – User Guide](https://scikit-learn.org/stable/user_guide.html)
+- [Jupyter – Documentation](https://docs.jupyter.org/en/latest/)
+- [XGBoost – Documentation](https://xgboost.readthedocs.io/en/stable/)
+- [imbalanced-learn – Documentation](https://imbalanced-learn.org/stable/)
+- [Optuna – Documentation](https://optuna.readthedocs.io/en/stable/)
+- [YData Profiling – Documentation](https://docs.profiling.ydata.ai/latest/)
+- [dtreeviz – Official Repository & Guide](https://github.com/parrt/dtreeviz)
+- [Requests – Quickstart Guide](https://requests.readthedocs.io/en/latest/user/quickstart/)
+- [Beautiful Soup 4 – Documentation](https://www.crummy.com/software/BeautifulSoup/bs4/doc/)
+- [Flask – Documentation](https://flask.palletsprojects.com/en/stable/)
+- [Streamlit – Documentation](https://docs.streamlit.io/)
+
 <div align="center">
   <a href="https://github.com/swapnil3104/Machine-Learning-Journey">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2500&pause=1000&color=00D2FF&center=true&vCenter=true&width=600&height=40&lines=Thank+You+for+Visiting!+%E2%AD%90;Happy+Learning+%26+Happy+Coding!+%F0%9F%9A%80" alt="Ending Typing Animation" />

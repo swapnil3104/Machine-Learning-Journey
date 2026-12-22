@@ -19,3 +19,12 @@ model/
 ├── ohe_embarked.pkl
 └── ohe_sex.pkl
 ```
+
+---
+
+## 📚 Official Documentation & References
+
+- [Python – pickle Module](https://docs.python.org/3/library/pickle.html)
+- [Scikit-learn – Model Persistence](https://scikit-learn.org/stable/model_persistence.html)
+- [Scikit-learn – OneHotEncoder API](https://scikit-learn.org/stable/modules/generated/sklearn.preprocessing.OneHotEncoder.html)
+- [Scikit-learn – Pipeline API](https://scikit-learn.org/stable/modules/generated/sklearn.pipeline.Pipeline.html)

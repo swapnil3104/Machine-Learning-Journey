@@ -2340,3 +2340,19 @@ EDA
 
 > **Final Rule:**
 > **Never build a machine learning model before understanding your data. EDA turns raw data into meaningful information and helps you make better modeling decisions.**
+
+---
+
+## 📚 Official Documentation & References
+
+- [Pandas – User Guide](https://pandas.pydata.org/docs/user_guide/index.html)
+- [Pandas – DataFrame.describe API](https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.describe.html)
+- [NumPy – User Guide](https://numpy.org/doc/stable/user/index.html)
+- [Matplotlib – Pyplot Tutorial](https://matplotlib.org/stable/tutorials/pyplot.html)
+- [Seaborn – User Guide & Tutorial](https://seaborn.pydata.org/tutorial.html)
+- [Seaborn – Visualizing Distributions](https://seaborn.pydata.org/tutorial/distributions.html)
+- [Seaborn – Categorical Plots](https://seaborn.pydata.org/tutorial/categorical.html)
+- [Seaborn – Relational Plots](https://seaborn.pydata.org/tutorial/relational.html)
+- [Seaborn – heatmap API](https://seaborn.pydata.org/generated/seaborn.heatmap.html)
+- [SciPy – scipy.stats.zscore API](https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.zscore.html)
+- [Python – sqlite3 Module](https://docs.python.org/3/library/sqlite3.html)

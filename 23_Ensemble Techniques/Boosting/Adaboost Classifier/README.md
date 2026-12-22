@@ -1543,3 +1543,21 @@ class-specific metrics, and be careful with noisy labels and outliers.
 ------------------------------------------------------------------------
 
 **End of Notes --- AdaBoost (Adaptive Boosting)**
+
+---
+
+## 📚 Official Documentation & References
+
+- [Scikit-learn – Ensemble Methods (AdaBoost)](https://scikit-learn.org/stable/modules/ensemble.html)
+- [Scikit-learn – AdaBoostClassifier API](https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.AdaBoostClassifier.html)
+- [Scikit-learn – AdaBoostRegressor API](https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.AdaBoostRegressor.html)
+- [Scikit-learn – DecisionTreeClassifier API](https://scikit-learn.org/stable/modules/generated/sklearn.tree.DecisionTreeClassifier.html)
+- [Scikit-learn – DecisionTreeRegressor API](https://scikit-learn.org/stable/modules/generated/sklearn.tree.DecisionTreeRegressor.html)
+- [Scikit-learn – StratifiedKFold API](https://scikit-learn.org/stable/modules/generated/sklearn.model_selection.StratifiedKFold.html)
+- [Scikit-learn – Hyperparameter Search (GridSearchCV)](https://scikit-learn.org/stable/modules/grid_search.html)
+- [Scikit-learn – classification_report API](https://scikit-learn.org/stable/modules/generated/sklearn.metrics.classification_report.html)
+- [Python – pathlib Module](https://docs.python.org/3/library/pathlib.html)
+- [Joblib – joblib.dump API](https://joblib.readthedocs.io/en/stable/generated/joblib.dump.html)
+- [NumPy – User Guide](https://numpy.org/doc/stable/user/index.html)
+- [Pandas – User Guide](https://pandas.pydata.org/docs/user_guide/index.html)
+- [Matplotlib – Pyplot Tutorial](https://matplotlib.org/stable/tutorials/pyplot.html)

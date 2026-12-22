@@ -441,3 +441,15 @@ Use it when your dataset contains:
 - It integrates seamlessly with **Pipeline**, making workflows cleaner and reducing the risk of data leakage.
 - Common transformations include **StandardScaler** for numerical data and **OneHotEncoder** for categorical data.
 - It is considered a best practice for building scalable and production-ready machine learning pipelines.
+
+---
+
+## 📚 Official Documentation & References
+
+- [Scikit-learn – ColumnTransformer API](https://scikit-learn.org/stable/modules/generated/sklearn.compose.ColumnTransformer.html)
+- [Scikit-learn – Pipelines and Composite Estimators](https://scikit-learn.org/stable/modules/compose.html)
+- [Scikit-learn – Pipeline API](https://scikit-learn.org/stable/modules/generated/sklearn.pipeline.Pipeline.html)
+- [Scikit-learn – SimpleImputer API](https://scikit-learn.org/stable/modules/generated/sklearn.impute.SimpleImputer.html)
+- [Scikit-learn – OneHotEncoder API](https://scikit-learn.org/stable/modules/generated/sklearn.preprocessing.OneHotEncoder.html)
+- [Scikit-learn – StandardScaler API](https://scikit-learn.org/stable/modules/generated/sklearn.preprocessing.StandardScaler.html)
+- [Pandas – User Guide](https://pandas.pydata.org/docs/user_guide/index.html)

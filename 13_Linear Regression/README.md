@@ -2765,3 +2765,26 @@ N → Normality
 M → Multicollinearity (No Perfect Multicollinearity)
 O → Outliers
 ```
+
+---
+
+## 📚 Official Documentation & References
+
+- [Scikit-learn – Linear Models](https://scikit-learn.org/stable/modules/linear_model.html)
+- [Scikit-learn – LinearRegression API](https://scikit-learn.org/stable/modules/generated/sklearn.linear_model.LinearRegression.html)
+- [Scikit-learn – Ridge API](https://scikit-learn.org/stable/modules/generated/sklearn.linear_model.Ridge.html)
+- [Scikit-learn – Lasso API](https://scikit-learn.org/stable/modules/generated/sklearn.linear_model.Lasso.html)
+- [Scikit-learn – ElasticNet API](https://scikit-learn.org/stable/modules/generated/sklearn.linear_model.ElasticNet.html)
+- [Scikit-learn – PolynomialFeatures API](https://scikit-learn.org/stable/modules/generated/sklearn.preprocessing.PolynomialFeatures.html)
+- [Scikit-learn – Metrics and Scoring](https://scikit-learn.org/stable/modules/model_evaluation.html)
+- [Scikit-learn – train_test_split API](https://scikit-learn.org/stable/modules/generated/sklearn.model_selection.train_test_split.html)
+- [Statsmodels – Linear Regression (OLS)](https://www.statsmodels.org/stable/regression.html)
+- [Statsmodels – variance_inflation_factor API](https://www.statsmodels.org/stable/generated/statsmodels.stats.outliers_influence.variance_inflation_factor.html)
+- [Statsmodels – het_breuschpagan API](https://www.statsmodels.org/stable/generated/statsmodels.stats.diagnostic.het_breuschpagan.html)
+- [SciPy – scipy.stats.shapiro API](https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.shapiro.html)
+- [SciPy – scipy.stats.zscore API](https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.zscore.html)
+- [NumPy – User Guide](https://numpy.org/doc/stable/user/index.html)
+- [Pandas – User Guide](https://pandas.pydata.org/docs/user_guide/index.html)
+- [Matplotlib – Pyplot Tutorial](https://matplotlib.org/stable/tutorials/pyplot.html)
+- [Seaborn – User Guide & Tutorial](https://seaborn.pydata.org/tutorial.html)
+- [Flask – Documentation](https://flask.palletsprojects.com/en/stable/)

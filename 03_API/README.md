@@ -42,3 +42,12 @@ Organized logically from HTTP basics to dataset construction:
 ├── API_Fatching.ipynb
 └── README.md
 ```
+
+---
+
+## 📚 Official Documentation & References
+
+- [Requests – Quickstart Guide](https://requests.readthedocs.io/en/latest/user/quickstart/)
+- [Python – json Module](https://docs.python.org/3/library/json.html)
+- [Pandas – json_normalize API](https://pandas.pydata.org/docs/reference/api/pandas.json_normalize.html)
+- [Pandas – User Guide](https://pandas.pydata.org/docs/user_guide/index.html)

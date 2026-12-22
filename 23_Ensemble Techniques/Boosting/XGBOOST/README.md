@@ -1268,3 +1268,19 @@ flowchart TD
 - [ ] Explain limitations, potential bias, and monitoring needs.
 
 **One-line summary:** XGBoost builds a powerful ensemble of decision trees by adding regularized, gradient-informed corrections in sequence, then uses validation and careful tuning to balance fit and generalization.
+
+---
+
+## 📚 Official Documentation & References
+
+- [XGBoost – Documentation](https://xgboost.readthedocs.io/en/stable/)
+- [XGBoost – Python API Reference](https://xgboost.readthedocs.io/en/stable/python/python_api.html)
+- [XGBoost – Tutorials](https://xgboost.readthedocs.io/en/stable/tutorials/index.html)
+- [SHAP – Documentation](https://shap.readthedocs.io/en/latest/)
+- [Scikit-learn – Hyperparameter Search (GridSearchCV)](https://scikit-learn.org/stable/modules/grid_search.html)
+- [Scikit-learn – StratifiedKFold API](https://scikit-learn.org/stable/modules/generated/sklearn.model_selection.StratifiedKFold.html)
+- [Scikit-learn – classification_report API](https://scikit-learn.org/stable/modules/generated/sklearn.metrics.classification_report.html)
+- [Scikit-learn – mean_squared_error API](https://scikit-learn.org/stable/modules/generated/sklearn.metrics.mean_squared_error.html)
+- [NumPy – User Guide](https://numpy.org/doc/stable/user/index.html)
+- [Pandas – User Guide](https://pandas.pydata.org/docs/user_guide/index.html)
+- [Matplotlib – Pyplot Tutorial](https://matplotlib.org/stable/tutorials/pyplot.html)

@@ -2381,3 +2381,21 @@ Core Concepts:
 12. **Always select evaluation metrics based on the actual business/problem requirements.**
 
 > 💡 **Remember:** SVM is fundamentally about finding a boundary that separates classes while keeping the **maximum possible margin**, with `C` controlling how much you are willing to violate that margin and kernels allowing the boundary to become non-linear.
+
+---
+
+## 📚 Official Documentation & References
+
+- [Scikit-learn – Support Vector Machines User Guide](https://scikit-learn.org/stable/modules/svm.html)
+- [Scikit-learn – SVC API](https://scikit-learn.org/stable/modules/generated/sklearn.svm.SVC.html)
+- [Scikit-learn – SVR API](https://scikit-learn.org/stable/modules/generated/sklearn.svm.SVR.html)
+- [Scikit-learn – LinearSVC API](https://scikit-learn.org/stable/modules/generated/sklearn.svm.LinearSVC.html)
+- [Scikit-learn – OneClassSVM API](https://scikit-learn.org/stable/modules/generated/sklearn.svm.OneClassSVM.html)
+- [Scikit-learn – Probability Calibration (CalibratedClassifierCV)](https://scikit-learn.org/stable/modules/calibration.html)
+- [Scikit-learn – StandardScaler API](https://scikit-learn.org/stable/modules/generated/sklearn.preprocessing.StandardScaler.html)
+- [Scikit-learn – Pipeline API](https://scikit-learn.org/stable/modules/generated/sklearn.pipeline.Pipeline.html)
+- [Scikit-learn – Hyperparameter Search (GridSearchCV)](https://scikit-learn.org/stable/modules/grid_search.html)
+- [Joblib – joblib.dump API](https://joblib.readthedocs.io/en/stable/generated/joblib.dump.html)
+- [NumPy – User Guide](https://numpy.org/doc/stable/user/index.html)
+- [Pandas – User Guide](https://pandas.pydata.org/docs/user_guide/index.html)
+- [Matplotlib – Pyplot Tutorial](https://matplotlib.org/stable/tutorials/pyplot.html)

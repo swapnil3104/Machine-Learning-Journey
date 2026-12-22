@@ -2209,3 +2209,12 @@ Model
 ```
 
 The most important skill is not knowing how to generate the report—it is knowing **how to interpret the report, investigate its warnings, understand the business context, and make correct decisions from the findings.**
+
+---
+
+## 📚 Official Documentation & References
+
+- [YData Profiling – Documentation](https://docs.profiling.ydata.ai/latest/)
+- [Pandas – User Guide](https://pandas.pydata.org/docs/user_guide/index.html)
+- [Jupyter – Documentation](https://docs.jupyter.org/en/latest/)
+- [Plotly – Python Documentation](https://plotly.com/python/)

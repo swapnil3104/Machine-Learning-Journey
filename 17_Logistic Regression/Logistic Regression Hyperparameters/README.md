@@ -1255,3 +1255,13 @@ Class Imbalance
 - [Scikit-learn — LogisticRegression API](https://scikit-learn.org/stable/modules/generated/sklearn.linear_model.LogisticRegression.html)
 - [Scikit-learn — LogisticRegressionCV](https://scikit-learn.org/stable/modules/generated/sklearn.linear_model.LogisticRegressionCV.html)
 - [Scikit-learn — Hyperparameter Search](https://scikit-learn.org/stable/modules/grid_search.html)
+
+---
+
+## 📚 Official Documentation & References
+
+- [Scikit-learn – Linear Models (Logistic Regression)](https://scikit-learn.org/stable/modules/linear_model.html)
+- [Scikit-learn – StandardScaler API](https://scikit-learn.org/stable/modules/generated/sklearn.preprocessing.StandardScaler.html)
+- [Scikit-learn – Cross-Validation](https://scikit-learn.org/stable/modules/cross_validation.html)
+- [Scikit-learn – Metrics and Scoring](https://scikit-learn.org/stable/modules/model_evaluation.html)
+- [Streamlit – Documentation](https://docs.streamlit.io/)

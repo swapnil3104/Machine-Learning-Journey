@@ -1742,3 +1742,18 @@ Monitor Generalization
 ```
 
 **Bias ↓ + Variance ↓ + Good Data + Proper Validation = Better Generalization**.
+
+---
+
+## 📚 Official Documentation & References
+
+- [Scikit-learn – Underfitting vs. Overfitting Example](https://scikit-learn.org/stable/auto_examples/model_selection/plot_underfitting_overfitting.html)
+- [Scikit-learn – Validation & Learning Curves](https://scikit-learn.org/stable/modules/learning_curve.html)
+- [Scikit-learn – Cross-Validation](https://scikit-learn.org/stable/modules/cross_validation.html)
+- [Scikit-learn – PolynomialFeatures API](https://scikit-learn.org/stable/modules/generated/sklearn.preprocessing.PolynomialFeatures.html)
+- [Scikit-learn – Ridge API](https://scikit-learn.org/stable/modules/generated/sklearn.linear_model.Ridge.html)
+- [Scikit-learn – Lasso API](https://scikit-learn.org/stable/modules/generated/sklearn.linear_model.Lasso.html)
+- [Scikit-learn – RandomForestRegressor API](https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.RandomForestRegressor.html)
+- [Scikit-learn – mean_squared_error API](https://scikit-learn.org/stable/modules/generated/sklearn.metrics.mean_squared_error.html)
+- [NumPy – User Guide](https://numpy.org/doc/stable/user/index.html)
+- [Matplotlib – Pyplot Tutorial](https://matplotlib.org/stable/tutorials/pyplot.html)

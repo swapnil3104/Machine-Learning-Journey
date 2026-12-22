@@ -50,3 +50,11 @@ Organized logically from JSON syntax to nested array normalization:
 ├── test.json
 └── train.json
 ```
+
+---
+
+## 📚 Official Documentation & References
+
+- [Python – json Module](https://docs.python.org/3/library/json.html)
+- [Pandas – read_json API](https://pandas.pydata.org/docs/reference/api/pandas.read_json.html)
+- [Pandas – json_normalize API](https://pandas.pydata.org/docs/reference/api/pandas.json_normalize.html)

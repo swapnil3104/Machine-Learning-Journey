@@ -1399,3 +1399,20 @@ flowchart TD
 - **Train** the model using a leakage-safe validation procedure.
 - **Score** the result using the correct metric.
 - **Improve** through more trials, then refit and evaluate the final model.
+
+---
+
+## 📚 Official Documentation & References
+
+- [Optuna – Documentation](https://optuna.readthedocs.io/en/stable/)
+- [Optuna – Samplers Reference (TPESampler)](https://optuna.readthedocs.io/en/stable/reference/samplers/index.html)
+- [Optuna – Pruners Reference](https://optuna.readthedocs.io/en/stable/reference/pruners.html)
+- [Optuna – Visualization Reference](https://optuna.readthedocs.io/en/stable/reference/visualization/index.html)
+- [Scikit-learn – Cross-Validation](https://scikit-learn.org/stable/modules/cross_validation.html)
+- [Scikit-learn – StratifiedKFold API](https://scikit-learn.org/stable/modules/generated/sklearn.model_selection.StratifiedKFold.html)
+- [Scikit-learn – Pipeline API](https://scikit-learn.org/stable/modules/generated/sklearn.pipeline.Pipeline.html)
+- [Scikit-learn – RandomForestClassifier API](https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.RandomForestClassifier.html)
+- [Scikit-learn – LogisticRegression API](https://scikit-learn.org/stable/modules/generated/sklearn.linear_model.LogisticRegression.html)
+- [Plotly – Python Documentation](https://plotly.com/python/)
+- [Python – json Module](https://docs.python.org/3/library/json.html)
+- [Python – sqlite3 Module](https://docs.python.org/3/library/sqlite3.html)

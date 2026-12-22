@@ -49,3 +49,11 @@ Organized logically from standard file reading to advanced Pandas parameters:
 ├── student-data.csv
 └── working-with-csv.ipynb
 ```
+
+---
+
+## 📚 Official Documentation & References
+
+- [Python – csv Module](https://docs.python.org/3/library/csv.html)
+- [Pandas – read_csv API](https://pandas.pydata.org/docs/reference/api/pandas.read_csv.html)
+- [Pandas – User Guide](https://pandas.pydata.org/docs/user_guide/index.html)

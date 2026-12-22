@@ -593,3 +593,24 @@ flowchart LR
     Step3 --> Step4["4️⃣ Multi-Service Stack<br/>(Docker Compose + FastAPI + Redis)"]
     Step4 --> Step5["5️⃣ Cloud Production<br/>(Registry Push + Kubernetes / Autoscaling)"]
 ```
+
+---
+
+## 📚 Official Documentation & References
+
+- [Docker – Documentation](https://docs.docker.com/)
+- [Docker – Dockerfile Reference](https://docs.docker.com/reference/dockerfile/)
+- [Docker – Compose Documentation](https://docs.docker.com/compose/)
+- [Docker – Storage & Volumes](https://docs.docker.com/engine/storage/)
+- [Docker – Multi-stage Builds](https://docs.docker.com/build/building/multi-stage/)
+- [Docker – Buildx CLI Reference](https://docs.docker.com/reference/cli/docker/buildx/build/)
+- [NVIDIA – Container Toolkit Documentation](https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/latest/index.html)
+- [FastAPI – Documentation](https://fastapi.tiangolo.com/)
+- [Pydantic – Documentation](https://docs.pydantic.dev/latest/)
+- [Uvicorn – Documentation](https://uvicorn.dev/)
+- [MLflow – Documentation](https://mlflow.org/docs/latest/index.html)
+- [Redis – Documentation](https://redis.io/docs/latest/)
+- [PyTorch – DataLoader & torch.utils.data](https://docs.pytorch.org/docs/stable/data.html)
+- [Scikit-learn – RandomForestClassifier API](https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.RandomForestClassifier.html)
+- [Joblib – joblib.dump API](https://joblib.readthedocs.io/en/stable/generated/joblib.dump.html)
+- [NumPy – User Guide](https://numpy.org/doc/stable/user/index.html)

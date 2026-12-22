@@ -1964,3 +1964,20 @@ Deployment
 ```
 
 > 💡 **Core idea to remember:** Naive Bayes estimates how probable each class is given the observed features, using Bayes' theorem and a simplifying conditional-independence assumption.
+
+---
+
+## 📚 Official Documentation & References
+
+- [Scikit-learn – Naive Bayes User Guide](https://scikit-learn.org/stable/modules/naive_bayes.html)
+- [Scikit-learn – GaussianNB API](https://scikit-learn.org/stable/modules/generated/sklearn.naive_bayes.GaussianNB.html)
+- [Scikit-learn – MultinomialNB API](https://scikit-learn.org/stable/modules/generated/sklearn.naive_bayes.MultinomialNB.html)
+- [Scikit-learn – BernoulliNB API](https://scikit-learn.org/stable/modules/generated/sklearn.naive_bayes.BernoulliNB.html)
+- [Scikit-learn – CategoricalNB API](https://scikit-learn.org/stable/modules/generated/sklearn.naive_bayes.CategoricalNB.html)
+- [Scikit-learn – ComplementNB API](https://scikit-learn.org/stable/modules/generated/sklearn.naive_bayes.ComplementNB.html)
+- [Scikit-learn – CountVectorizer API](https://scikit-learn.org/stable/modules/generated/sklearn.feature_extraction.text.CountVectorizer.html)
+- [Scikit-learn – TfidfVectorizer API](https://scikit-learn.org/stable/modules/generated/sklearn.feature_extraction.text.TfidfVectorizer.html)
+- [Scikit-learn – Pipeline API](https://scikit-learn.org/stable/modules/generated/sklearn.pipeline.Pipeline.html)
+- [Scikit-learn – classification_report API](https://scikit-learn.org/stable/modules/generated/sklearn.metrics.classification_report.html)
+- [Python – collections Module](https://docs.python.org/3/library/collections.html)
+- [Pandas – User Guide](https://pandas.pydata.org/docs/user_guide/index.html)

@@ -657,3 +657,20 @@ Customer Churn Prediction
 - Pipelines help prevent **data leakage** by ensuring preprocessing is learned only from the training data.
 - They integrate seamlessly with **ColumnTransformer**, **GridSearchCV**, and cross-validation.
 - Pipelines make ML code cleaner, reproducible, scalable, and production-ready.
+
+---
+
+## 📚 Official Documentation & References
+
+- [Scikit-learn – Pipelines and Composite Estimators](https://scikit-learn.org/stable/modules/compose.html)
+- [Scikit-learn – Pipeline API](https://scikit-learn.org/stable/modules/generated/sklearn.pipeline.Pipeline.html)
+- [Scikit-learn – ColumnTransformer API](https://scikit-learn.org/stable/modules/generated/sklearn.compose.ColumnTransformer.html)
+- [Scikit-learn – SimpleImputer API](https://scikit-learn.org/stable/modules/generated/sklearn.impute.SimpleImputer.html)
+- [Scikit-learn – OneHotEncoder API](https://scikit-learn.org/stable/modules/generated/sklearn.preprocessing.OneHotEncoder.html)
+- [Scikit-learn – StandardScaler API](https://scikit-learn.org/stable/modules/generated/sklearn.preprocessing.StandardScaler.html)
+- [Scikit-learn – Common Pitfalls (Data Leakage)](https://scikit-learn.org/stable/common_pitfalls.html)
+- [Scikit-learn – Tuning Hyperparameters (GridSearchCV)](https://scikit-learn.org/stable/modules/grid_search.html)
+- [Scikit-learn – Model Persistence](https://scikit-learn.org/stable/model_persistence.html)
+- [Python – pickle Module](https://docs.python.org/3/library/pickle.html)
+- [Joblib – Documentation](https://joblib.readthedocs.io/en/stable/)
+- [Pandas – User Guide](https://pandas.pydata.org/docs/user_guide/index.html)

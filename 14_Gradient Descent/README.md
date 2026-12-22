@@ -2793,3 +2793,17 @@ Mathematically:
 ```
 
 > **Gradient Descent = repeatedly adjusting model parameters in the direction that decreases the loss.**
+
+---
+
+## 📚 Official Documentation & References
+
+- [Scikit-learn – Stochastic Gradient Descent](https://scikit-learn.org/stable/modules/sgd.html)
+- [Scikit-learn – SGDRegressor API](https://scikit-learn.org/stable/modules/generated/sklearn.linear_model.SGDRegressor.html)
+- [Scikit-learn – StandardScaler API](https://scikit-learn.org/stable/modules/generated/sklearn.preprocessing.StandardScaler.html)
+- [TensorFlow – Guide](https://www.tensorflow.org/guide)
+- [Keras – Adam Optimizer API](https://keras.io/api/optimizers/adam/)
+- [NumPy – User Guide](https://numpy.org/doc/stable/user/index.html)
+- [Pandas – User Guide](https://pandas.pydata.org/docs/user_guide/index.html)
+- [Matplotlib – 3D Plotting Toolkit (mplot3d)](https://matplotlib.org/stable/api/toolkits/mplot3d.html)
+- [Matplotlib – Pyplot Tutorial](https://matplotlib.org/stable/tutorials/pyplot.html)

@@ -48,3 +48,11 @@ Organized logically from DOM inspection to automated web harvesting:
 ├── web Scraping.ipynb
 └── web.ipynb
 ```
+
+---
+
+## 📚 Official Documentation & References
+
+- [Beautiful Soup 4 – Documentation](https://www.crummy.com/software/BeautifulSoup/bs4/doc/)
+- [Requests – Quickstart Guide](https://requests.readthedocs.io/en/latest/user/quickstart/)
+- [Pandas – User Guide](https://pandas.pydata.org/docs/user_guide/index.html)

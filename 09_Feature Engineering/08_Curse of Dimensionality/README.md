@@ -1836,3 +1836,15 @@ Efficient & Generalizable ML Model
 ```
 
 A strong Machine Learning practitioner should understand **when high dimensionality is a problem, why it occurs, how it affects different algorithms, and which dimensionality-management technique is appropriate for the problem.**
+
+---
+
+## 📚 Official Documentation & References
+
+- [Scikit-learn – Decomposition (PCA)](https://scikit-learn.org/stable/modules/decomposition.html)
+- [Scikit-learn – PCA API](https://scikit-learn.org/stable/modules/generated/sklearn.decomposition.PCA.html)
+- [Scikit-learn – StandardScaler API](https://scikit-learn.org/stable/modules/generated/sklearn.preprocessing.StandardScaler.html)
+- [Scikit-learn – Pipeline API](https://scikit-learn.org/stable/modules/generated/sklearn.pipeline.Pipeline.html)
+- [Scikit-learn – Cross-Validation](https://scikit-learn.org/stable/modules/cross_validation.html)
+- [Scikit-learn – train_test_split API](https://scikit-learn.org/stable/modules/generated/sklearn.model_selection.train_test_split.html)
+- [Scikit-learn – LogisticRegression API](https://scikit-learn.org/stable/modules/generated/sklearn.linear_model.LogisticRegression.html)

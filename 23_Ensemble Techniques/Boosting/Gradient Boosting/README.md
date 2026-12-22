@@ -1137,3 +1137,19 @@ flowchart TD
 ---
 
 **End of Notes**
+
+---
+
+## 📚 Official Documentation & References
+
+- [Scikit-learn – Ensemble Methods (Gradient Boosting)](https://scikit-learn.org/stable/modules/ensemble.html)
+- [Scikit-learn – GradientBoostingClassifier API](https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.GradientBoostingClassifier.html)
+- [Scikit-learn – GradientBoostingRegressor API](https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.GradientBoostingRegressor.html)
+- [Scikit-learn – HistGradientBoostingRegressor API](https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.HistGradientBoostingRegressor.html)
+- [Scikit-learn – Permutation Feature Importance](https://scikit-learn.org/stable/modules/permutation_importance.html)
+- [Scikit-learn – Hyperparameter Search](https://scikit-learn.org/stable/modules/grid_search.html)
+- [Scikit-learn – mean_squared_error API](https://scikit-learn.org/stable/modules/generated/sklearn.metrics.mean_squared_error.html)
+- [Scikit-learn – r2_score API](https://scikit-learn.org/stable/modules/generated/sklearn.metrics.r2_score.html)
+- [Joblib – joblib.dump API](https://joblib.readthedocs.io/en/stable/generated/joblib.dump.html)
+- [Pandas – User Guide](https://pandas.pydata.org/docs/user_guide/index.html)
+- [Matplotlib – Pyplot Tutorial](https://matplotlib.org/stable/tutorials/pyplot.html)

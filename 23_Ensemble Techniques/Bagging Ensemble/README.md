@@ -1636,3 +1636,16 @@ The complete Bagging concept can be remembered as:
 > ⚔️ **Bagging is independent/parallel; Boosting is sequential.**
 
 > 🧠 **Main goal = Reduce Variance and Improve Generalization.**
+
+---
+
+## 📚 Official Documentation & References
+
+- [Scikit-learn – Ensemble Methods (Bagging)](https://scikit-learn.org/stable/modules/ensemble.html)
+- [Scikit-learn – BaggingClassifier API](https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.BaggingClassifier.html)
+- [Scikit-learn – BaggingRegressor API](https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.BaggingRegressor.html)
+- [Scikit-learn – DecisionTreeClassifier API](https://scikit-learn.org/stable/modules/generated/sklearn.tree.DecisionTreeClassifier.html)
+- [Scikit-learn – DecisionTreeRegressor API](https://scikit-learn.org/stable/modules/generated/sklearn.tree.DecisionTreeRegressor.html)
+- [Scikit-learn – Cross-Validation](https://scikit-learn.org/stable/modules/cross_validation.html)
+- [Scikit-learn – Hyperparameter Search (GridSearchCV)](https://scikit-learn.org/stable/modules/grid_search.html)
+- [Pandas – User Guide](https://pandas.pydata.org/docs/user_guide/index.html)

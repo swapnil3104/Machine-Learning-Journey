@@ -1736,3 +1736,16 @@ Choose treatment
      ↓
 Validate ML performance
 ```
+
+---
+
+## 📚 Official Documentation & References
+
+- [Scikit-learn – Novelty and Outlier Detection](https://scikit-learn.org/stable/modules/outlier_detection.html)
+- [Scikit-learn – IsolationForest API](https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.IsolationForest.html)
+- [Scikit-learn – RobustScaler API](https://scikit-learn.org/stable/modules/generated/sklearn.preprocessing.RobustScaler.html)
+- [SciPy – Statistical Functions (scipy.stats)](https://docs.scipy.org/doc/scipy/reference/stats.html)
+- [SciPy – scipy.stats.zscore API](https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.zscore.html)
+- [NumPy – User Guide](https://numpy.org/doc/stable/user/index.html)
+- [Pandas – User Guide](https://pandas.pydata.org/docs/user_guide/index.html)
+- [Matplotlib – Pyplot Tutorial](https://matplotlib.org/stable/tutorials/pyplot.html)
